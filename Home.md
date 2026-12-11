@@ -48,7 +48,7 @@ Welcome to the developer and project handbook for **The Fashion Store**, a MERN-
 
 The application code and committed documents in the main repository are authoritative. This Wiki is a developer-friendly guide and should be updated when implementation changes.
 
-Detailed security test cases belong in `docs/security/SECURITY_TEST_PLAN.md` in the main repository once that document is added there. This Wiki's [Security and Operations](Security-and-Operations) page gives an overview and links to that canonical document.
+Detailed security test cases are maintained in the main repository at [docs/security/SECURITY_TEST_PLAN.md](https://github.com/MaheraKeshan/the-fashion-store/blob/main/docs/security/SECURITY_TEST_PLAN.md?utm_source=chatgpt.com). This Wiki's Security and Operations page provides an overview and links to that canonical document.
 
 ## Current development status
 
