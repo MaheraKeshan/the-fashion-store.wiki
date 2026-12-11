@@ -4,11 +4,7 @@
 
 Security work is part of development. This page is an overview, not a claim that the application has passed an independent penetration test, compliance assessment or production security review.
 
-The detailed, version-controlled security test plan should be stored in the main repository at:
-
-`docs/security/SECURITY_TEST_PLAN.md`
-
-When that file is committed, link it here and treat it as the canonical detailed test matrix. Avoid maintaining conflicting copies in the Wiki.
+The detailed, version-controlled security test plan is maintained in the main repository at [docs/security/SECURITY_TEST_PLAN.md](https://github.com/MaheraKeshan/the-fashion-store/blob/main/docs/security/SECURITY_TEST_PLAN.md?utm_source=chatgpt.com). Treat that file as the canonical detailed test matrix and avoid maintaining conflicting copies in this Wiki.
 
 ## Priority security controls
 
